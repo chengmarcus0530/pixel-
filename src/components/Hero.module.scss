@@ -1,0 +1,81 @@
+$white: #fff;
+$black: #000;
+$transition: all 0.3s ease;
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 650px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 4rem;
+
+  &__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.4) 100%);
+    z-index: 1;
+  }
+
+  &__gts {
+    position: absolute;
+    top: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11rem;
+    font-weight: 900;
+    font-style: italic;
+    color: $white;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    z-index: 2;
+    white-space: nowrap;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  &__title {
+    font-size: 3.8rem;
+    font-weight: 900;
+    font-style: italic;
+    color: $white;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    line-height: 1;
+  }
+
+  &__cta {
+    background-color: $black;
+    color: $white;
+    padding: 0.85rem 2.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 2rem;
+    transition: $transition;
+
+    &:hover {
+      background-color: #333;
+    }
+  }
+}

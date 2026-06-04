@@ -1,0 +1,70 @@
+$white: #fff;
+$black: #000000;
+$transition: all 0.3s ease;
+$max-width: 1280px;
+
+.footer {
+  background-color: #ffffff;
+  color: $black;
+  padding: 4rem 1.5rem 1.5rem;
+
+  &__inner {
+    max-width: $max-width;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #000000;
+  }
+
+  &__logo {
+    color: $white;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  &__tagline {
+    font-size: 0.875rem;
+    line-height: 1.6;
+    max-width: 280px;
+  }
+
+  &__colTitle {
+    color: $white;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  &__colLinks {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    a {
+      font-size: 0.875rem;
+      color: $black;
+      transition: $transition;
+
+      &:hover {
+        color: $white;
+      }
+    }
+  }
+
+  &__bottom {
+    max-width: $max-width;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 0.75rem;
+    padding-top: 1.5rem;
+    color: $black;
+  }
+}
